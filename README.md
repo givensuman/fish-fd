@@ -1,41 +1,37 @@
-<div align="center">
-  <img alt="fish-fd" src="./assets/logo.png" height="200" />
-</div>
+![fish-fd logo](./assets/logo.png)
 
 # fish-fd
 
-An `fd` plugin for the Fish shell.
-
-### Installation
+## Installation
 
 Install with [fisher](https://github.com/jorgebucaran/fisher):
 
-```shell
+```fish
 fisher install givensuman/fish-fd
 ```
 
-### Usage
+## Usage
 
-Replaces `find` with `fd`. To run the normal `find` command, use `rfind`.
+In interactive shells, `find` is replaced with `fd`. Use `rfind` to run the original `find`. Scripts and other non-interactive shells are not affected. Note that `fd` does not accept the same arguments as `find`.
 
-| Variable  | Description                            | Default                            |
-| --------- | -------------------------------------- | ---------------------------------- |
-| fd_params | `fd` params to be used with every call | `--hidden --follow --exclude .git` |
+| Command | Runs | Description |
+| --- | --- | --- |
+| `fda` | `fd --no-ignore` | Find all files |
+| `fdd` | `fd --type d` | Find directories only |
+| `fde` | `fd --extension` | Find files by extension |
+| `fdf` | `fd --type f` | Find regular files only |
+| `fdx` | `fd --type x` | Find executable files only |
 
-### Aliases
+## Configuration
 
-| Alias | Command          | Description                |
-| ----- | ---------------- | -------------------------- |
-| fda   | `fd --no-ignore` | Find all files             |
-| fdd   | `fd --type d`    | Find directories only      |
-| fde   | `fd --extension` | Find files by extension    |
-| fdf   | `fd --type f`    | Find regular files only    |
-| fdx   | `fd --type x`    | Find executable files only |
+| Variable | Description | Default |
+| --- | --- | --- |
+| `fd_params` | Options for every `fd` call | `--hidden --follow --exclude .git` |
 
-### Requirements
+## Requirements
 
 Just requires [fd](https://github.com/sharkdp/fd)!
 
-### License
+## License
 
 [MIT](./LICENSE)
