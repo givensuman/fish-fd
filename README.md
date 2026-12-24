@@ -2,6 +2,8 @@
 
 # fish-fd
 
+Developed on [Tangled](https://tangled.org/given.tngl.sh/fish-fd). The [GitHub repository](https://github.com/givensuman/fish-fd) is a mirror.
+
 ## Installation
 
 Install with [fisher](https://github.com/jorgebucaran/fisher):
